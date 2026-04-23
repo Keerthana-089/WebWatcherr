@@ -114,9 +114,9 @@ Contributions are welcome!
 
 ## 👩‍💻 Authors  
 
+* **Chenna Keerthana**
 * **Vennela Naga Sai.M**  
-* **Varshitha Mandha**  
-* **Keerthana.C**
+* **Varshitha Mandha**
 * **Pravallika.R** 
 
 
